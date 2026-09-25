@@ -19,19 +19,15 @@ export PATH="$JAVA_HOME/bin:$PATH"
 
 echo "$JAVA_HOME"
 
-
-
 VS Code doesn't understand Java out of the box -- one extension pack adds it all: syntax highlighting, debugging, and a Run button.
 Open VS Code and click the Extensions icon in the left sidebar -- the one that looks like four squares.
 Search for "Extension Pack for Java" and install the one published by Microsoft.
-
 
 
 Open VS Code :
 Click the Extensions icon on the left (the four squares).
 Search for Extension Pack for Java.
 Install the extension published by Microsoft.
-
 
 git clone https://github.com/afzal-1002/OOP_JAVA
 
